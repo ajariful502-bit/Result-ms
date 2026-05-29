@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Adarsha Student Result Manager",
+  "description": "A secure platform to manage academic results, featuring bulk uploads, PDF marksheets, real-time notifications, and dark mode support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
